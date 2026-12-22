@@ -1,0 +1,14 @@
+# Environment and secrets
+.env
+.venv/
+
+# Local database
+data/care.db
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Private working document, not part of the submission
+capstone_brief.txt

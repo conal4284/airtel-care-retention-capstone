@@ -1,0 +1,11 @@
+chart,finding,subject,value
+city_bar,mean_resolution_hours,Bengaluru,23.546843853820597
+city_bar,mean_resolution_hours,Delhi,25.841628264208907
+city_bar,mean_resolution_hours,Hyderabad,30.123929471032746
+city_bar,mean_resolution_hours,Mumbai,25.833625218914186
+city_bar,slowest_city_mean_resolution_hours,Hyderabad,30.123929471032746
+city_bar,fastest_city_mean_resolution_hours,Bengaluru,23.546843853820597
+resolution_hist,mean_resolution_hours,all_closed_tickets,26.06506300114548
+resolution_hist,median_resolution_hours,all_closed_tickets,21.9
+resolution_hist,skew_resolution_hours,all_closed_tickets,2.057448014541043
+corr_heatmap,strongest_correlation_with_churned,retention_offer_declined,0.8194280601420765

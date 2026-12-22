@@ -1,0 +1,6 @@
+test_id,description,statistic,df,p_value,decision
+T1,"one-sample t: mean resolution_hours = 24 h, two-sided (closed tickets)",7.304176284104493,3491,3.4391931805542524e-13,reject_H0
+T2,"two-sample t (Welch SE, df n1+n2-2): weekday vs weekend mean resolution_hours (closed tickets, Monday-Friday by created_at)",-1.3413185632874682,3490,0.17990432259572067,fail_to_reject_H0
+T3,"paired t: agent hours_before - hours_after, mean difference = 0 (30 agents)",4.818961631162931,29,4.194968268798847e-05,reject_H0
+T4,"one-way ANOVA: equal mean resolution_hours in Bengaluru, Delhi, Hyderabad, Mumbai (closed tickets; df = between groups)",12.381246932660217,3,4.9639262232253955e-08,reject_H0
+T5,"chi-square independence: city x channel, 4 metro cities (closed tickets)",42.39083903174848,6,1.53930138850566e-07,reject_H0
